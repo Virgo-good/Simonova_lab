@@ -1,0 +1,14 @@
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.GeneratedMSBuildEditorConfig.editorconfig
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.AssemblyInfoInputs.cache
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.AssemblyInfo.cs
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.csproj.CoreCompileInputs.cache
+d:\labaxuiny\laba2Console\bin\Debug\net10.0\laba2Console.exe
+D:\labaxuiny\laba2Console\bin\Debug\net10.0\laba2Console.deps.json
+D:\labaxuiny\laba2Console\bin\Debug\net10.0\laba2Console.runtimeconfig.json
+d:\labaxuiny\laba2Console\bin\Debug\net10.0\laba2Console.dll
+d:\labaxuiny\laba2Console\bin\Debug\net10.0\laba2Console.pdb
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.dll
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\refint\laba2Console.dll
+d:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.pdb
+D:\labaxuiny\laba2Console\obj\Debug\net10.0\laba2Console.genruntimeconfig.cache
+D:\labaxuiny\laba2Console\obj\Debug\net10.0\ref\laba2Console.dll
